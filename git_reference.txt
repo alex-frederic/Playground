@@ -120,5 +120,8 @@ git push -u origin main
 * git pull <origin> :<destination> to make a new destination branch if it doesn't already exist (git pull <origin> :destination>) and then merge it into current branch
 
 * git checkout -b <local_branch> <origin>/<remote_branch> to create a new branch <local_branch> set to track existing <origin>/<remote_branch>
+	git checkout --track <origin>/<new_branch> does similar by creating local branch <new_branch> and remote tracking branch <origin>/<new_branch>
 * git branch -u <origin>/<remote_branch> to set <current_branch> to track <origin>/<remote_branch>
 * git branch -u <origin>/<remote_branch> <local_branch> to set <local_branch> to track <origin>/<remote_branch>
+* git branch -vv to check upstream of every branch
+* git remote show <remote> to check <remote> configuration settings
